@@ -395,6 +395,8 @@ footer .brand-logo-inverse{display:block}
 .reference-home .product-info h3,
 .reference-home .product-card.card-dark .product-info h3{color:#fff}
 .reference-home .product-info p{color:#c3d0da;margin-top:14px}
+.reference-home .product-info h3,
+.reference-home .product-info p{color:#fff}
 .reference-home .product-card:nth-child(5){grid-column:2}
 .reference-home .product-card:nth-child(6){grid-column:3}
 .button,.header-cta{border-radius:999px}
@@ -569,6 +571,11 @@ h1 em,h2 em,h3 em{color:#fc7203}
 .industries-page,.industries-page .inner-page,.industries-page .page-hero,.industries-page .page-industries,.industries-page .page-cta{background:#fff}
 .industries-page .page-hero{padding-bottom:30px}
 .industries-page .page-industries{padding-top:30px}
+
+/* Ensure all text inside navy product cards is clearly white. */
+.catalog-card.card-dark span,
+.catalog-card.card-dark h2,
+.catalog-card.card-dark p{color:#fff}
 .industries-page .page-cta{background:#f4f7fa}
 .quality-page .page-hero{padding-bottom:30px}
 .quality-page .detail-quality{padding-top:30px}
